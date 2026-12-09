@@ -1,242 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "api-and-interface-design": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/api-and-interface-design/SKILL.md",
-      "skillFolderHash": "f5d5abdf47ee8817f71a481eaaff9484bccdeda7",
-      "installedAt": "2026-07-11T09:55:17.114Z",
-      "updatedAt": "2026-11-13T12:00:16.845Z"
-    },
-    "browser-testing-with-devtools": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/browser-testing-with-devtools/SKILL.md",
-      "skillFolderHash": "7ad5cf16aadfa2cc2d8d2bc7ec38246adf11e1c3",
-      "installedAt": "2026-07-11T09:55:17.115Z",
-      "updatedAt": "2026-11-13T12:00:16.891Z"
-    },
-    "ci-cd-and-automation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/ci-cd-and-automation/SKILL.md",
-      "skillFolderHash": "3478f4b2f32cb5899b1a036b14f167bb86c79456",
-      "installedAt": "2026-07-11T09:55:17.116Z",
-      "updatedAt": "2026-11-19T11:46:48.730Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "code-review-and-quality": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/code-review-and-quality/SKILL.md",
-      "skillFolderHash": "d1a6c836ddbbb63565dc3aa799e72a41e6d7642c",
-      "installedAt": "2026-07-11T09:55:17.117Z",
-      "updatedAt": "2026-11-19T11:46:48.785Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "code-simplification": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/code-simplification/SKILL.md",
-      "skillFolderHash": "957272f55c03d2aacd8292ee6ee8e74ea33692bb",
-      "installedAt": "2026-07-11T09:55:17.118Z",
-      "updatedAt": "2026-11-13T12:00:17.031Z"
-    },
-    "context-engineering": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/context-engineering/SKILL.md",
-      "skillFolderHash": "25ed17b1dfa0b03364baaac492a56e90af280dd3",
-      "installedAt": "2026-07-11T09:55:17.118Z",
-      "updatedAt": "2026-11-13T12:00:17.081Z"
-    },
-    "debugging-and-error-recovery": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/debugging-and-error-recovery/SKILL.md",
-      "skillFolderHash": "257b0d3681738167d15f67d7120291128159ce32",
-      "installedAt": "2026-07-11T09:55:17.119Z",
-      "updatedAt": "2026-11-19T11:46:48.834Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "deprecation-and-migration": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/deprecation-and-migration/SKILL.md",
-      "skillFolderHash": "ec16987cde352dc79e2e291aebec4756040fa30d",
-      "installedAt": "2026-07-11T09:55:17.120Z",
-      "updatedAt": "2026-11-13T12:00:17.174Z"
-    },
-    "documentation-and-adrs": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/documentation-and-adrs/SKILL.md",
-      "skillFolderHash": "09b6d9f338a00bdecfc62ba7cad3221c41b48560",
-      "installedAt": "2026-07-11T09:55:17.121Z",
-      "updatedAt": "2026-11-19T11:46:48.883Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "doubt-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/doubt-driven-development/SKILL.md",
-      "skillFolderHash": "6be82022c2d314173d591edbddb4478c0c796602",
-      "installedAt": "2026-07-11T09:55:17.121Z",
-      "updatedAt": "2026-11-13T12:00:17.270Z"
-    },
-    "frontend-ui-engineering": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/frontend-ui-engineering/SKILL.md",
-      "skillFolderHash": "2b9a586e5e0e7b99c43e479bdce6f3300be4c145",
-      "installedAt": "2026-07-11T09:55:17.122Z",
-      "updatedAt": "2026-11-19T11:46:48.926Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "git-workflow-and-versioning": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/git-workflow-and-versioning/SKILL.md",
-      "skillFolderHash": "3919738ebf5099160a723ef57abc3135fbf9d575",
-      "installedAt": "2026-07-11T09:55:17.123Z",
-      "updatedAt": "2026-11-13T12:00:17.357Z"
-    },
-    "idea-refine": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/idea-refine/SKILL.md",
-      "skillFolderHash": "0c75c3e2a5c7579c2f40491963375a00acdb8d42",
-      "installedAt": "2026-07-11T09:55:17.123Z",
-      "updatedAt": "2026-11-13T12:00:17.417Z"
-    },
-    "incremental-implementation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/incremental-implementation/SKILL.md",
-      "skillFolderHash": "a3e2fab3e3b97e078e2404a505c4b2fa5e123c9b",
-      "installedAt": "2026-07-11T09:55:17.124Z",
-      "updatedAt": "2026-10-14T09:42:08.627Z"
-    },
-    "interview-me": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/interview-me/SKILL.md",
-      "skillFolderHash": "2a391376521dee060881b7edc676e58a564616f2",
-      "installedAt": "2026-07-11T09:55:17.125Z",
-      "updatedAt": "2026-10-14T09:42:12.773Z"
-    },
-    "observability-and-instrumentation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/observability-and-instrumentation/SKILL.md",
-      "skillFolderHash": "1e8f1c0144e2b8f7859f5870329a31f8abc58193",
-      "installedAt": "2026-07-11T09:55:17.126Z",
-      "updatedAt": "2026-10-14T09:42:13.987Z"
-    },
-    "performance-optimization": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/performance-optimization/SKILL.md",
-      "skillFolderHash": "dcbfd29d22392c1e2476f7da337537025e30bc51",
-      "installedAt": "2026-07-11T09:55:17.126Z",
-      "updatedAt": "2026-11-13T12:00:17.466Z"
-    },
-    "planning-and-task-breakdown": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/planning-and-task-breakdown/SKILL.md",
-      "skillFolderHash": "7a1798a5f848a910c2e29a76cda8374a57b8de0a",
-      "installedAt": "2026-07-11T09:55:17.127Z",
-      "updatedAt": "2026-11-19T11:46:48.970Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "security-and-hardening": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/security-and-hardening/SKILL.md",
-      "skillFolderHash": "165116cd1e9e99c64e4015f7257bdd130545e244",
-      "installedAt": "2026-07-11T09:55:17.128Z",
-      "updatedAt": "2026-11-19T11:46:49.028Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "shipping-and-launch": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/shipping-and-launch/SKILL.md",
-      "skillFolderHash": "1a1a948604a436373a1fc825142bd10ad7c31b36",
-      "installedAt": "2026-07-11T09:55:17.129Z",
-      "updatedAt": "2026-11-13T12:00:17.557Z"
-    },
-    "source-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/source-driven-development/SKILL.md",
-      "skillFolderHash": "80f7db00d09fde82ceb383a5b11bb00781a4d4dc",
-      "installedAt": "2026-07-11T09:55:17.130Z",
-      "updatedAt": "2026-11-13T12:00:17.598Z"
-    },
-    "spec-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/spec-driven-development/SKILL.md",
-      "skillFolderHash": "1897c29ed4dcf99aa9fa89545ba0437572bc5b48",
-      "installedAt": "2026-07-11T09:55:17.130Z",
-      "updatedAt": "2026-11-19T11:46:49.087Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "test-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/test-driven-development/SKILL.md",
-      "skillFolderHash": "29ce2ecea0c69545a9a5002d59e8eb5681a33aa2",
-      "installedAt": "2026-07-11T09:55:17.131Z",
-      "updatedAt": "2026-11-19T11:46:49.141Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "using-agent-skills": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/using-agent-skills/SKILL.md",
-      "skillFolderHash": "4f15d40043a102dace616408938c772483cd2902",
-      "installedAt": "2026-07-11T09:55:17.132Z",
-      "updatedAt": "2026-11-19T11:46:49.188Z",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-07-11T09:55:18.938Z",
-      "updatedAt": "2026-07-11T09:55:18.938Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -257,5 +19,252 @@
     "augment",
     "kilo",
     "pi"
-  ]
+  ],
+  "skills": {
+    "api-and-interface-design": {
+      "installedAt": "2026-07-11T09:55:17.114Z",
+      "skillFolderHash": "f5d5abdf47ee8817f71a481eaaff9484bccdeda7",
+      "skillPath": "skills/api-and-interface-design/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-11-13T12:00:16.845Z"
+    },
+    "browser-testing-with-devtools": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.115Z",
+      "skillFolderHash": "591b5fcb5be0acb27b8cbc4ce23b57fce761c8c6",
+      "skillPath": "skills/browser-testing-with-devtools/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.077Z"
+    },
+    "ci-cd-and-automation": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.116Z",
+      "skillFolderHash": "791404ce5df5d764cb5f947ae317a9d8f39e8a95",
+      "skillPath": "skills/ci-cd-and-automation/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.150Z"
+    },
+    "code-review-and-quality": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.117Z",
+      "skillFolderHash": "736de7c492fee8ca992d89add84eb0065f0f4796",
+      "skillPath": "skills/code-review-and-quality/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.264Z"
+    },
+    "code-simplification": {
+      "installedAt": "2026-07-11T09:55:17.118Z",
+      "skillFolderHash": "957272f55c03d2aacd8292ee6ee8e74ea33692bb",
+      "skillPath": "skills/code-simplification/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-11-13T12:00:17.031Z"
+    },
+    "context-engineering": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.118Z",
+      "skillFolderHash": "832e0da13e4f6e786eb245966441905438c38a43",
+      "skillPath": "skills/context-engineering/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.358Z"
+    },
+    "debugging-and-error-recovery": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.119Z",
+      "skillFolderHash": "2b3752dc81eaffb557c53d8c28894a2171b5f9bb",
+      "skillPath": "skills/debugging-and-error-recovery/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.447Z"
+    },
+    "deprecation-and-migration": {
+      "installedAt": "2026-07-11T09:55:17.120Z",
+      "skillFolderHash": "ec16987cde352dc79e2e291aebec4756040fa30d",
+      "skillPath": "skills/deprecation-and-migration/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-11-13T12:00:17.174Z"
+    },
+    "documentation-and-adrs": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.121Z",
+      "skillFolderHash": "8802548e2186b1c32f371d858221b48ba4a0aa48",
+      "skillPath": "skills/documentation-and-adrs/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.503Z"
+    },
+    "doubt-driven-development": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.121Z",
+      "skillFolderHash": "1355f19cedf0f7b5ff8c49555f66c8263a297484",
+      "skillPath": "skills/doubt-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.574Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-07-11T09:55:18.938Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-07-11T09:55:18.938Z"
+    },
+    "frontend-ui-engineering": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.122Z",
+      "skillFolderHash": "93a0db2536c0547c564573ae169c461bebdc3b0f",
+      "skillPath": "skills/frontend-ui-engineering/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.645Z"
+    },
+    "git-workflow-and-versioning": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.123Z",
+      "skillFolderHash": "04ffa0aec0cc270cf41fe837640f576ab85d8a44",
+      "skillPath": "skills/git-workflow-and-versioning/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.725Z"
+    },
+    "idea-refine": {
+      "installedAt": "2026-07-11T09:55:17.123Z",
+      "skillFolderHash": "0c75c3e2a5c7579c2f40491963375a00acdb8d42",
+      "skillPath": "skills/idea-refine/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-11-13T12:00:17.417Z"
+    },
+    "incremental-implementation": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.124Z",
+      "skillFolderHash": "14b65b99ad49530423806aaef3a18d0497a7bf5b",
+      "skillPath": "skills/incremental-implementation/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.804Z"
+    },
+    "interview-me": {
+      "installedAt": "2026-07-11T09:55:17.125Z",
+      "skillFolderHash": "2a391376521dee060881b7edc676e58a564616f2",
+      "skillPath": "skills/interview-me/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-10-14T09:42:12.773Z"
+    },
+    "observability-and-instrumentation": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.126Z",
+      "skillFolderHash": "4bc76abba5f1da6938e3c9026dbd27dc33db053f",
+      "skillPath": "skills/observability-and-instrumentation/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.872Z"
+    },
+    "performance-optimization": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.126Z",
+      "skillFolderHash": "c831870d50f898dceef150129045387faf2f4cbc",
+      "skillPath": "skills/performance-optimization/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:27.935Z"
+    },
+    "planning-and-task-breakdown": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.127Z",
+      "skillFolderHash": "78a685ef05e26464f612b8b08415878cd086cf58",
+      "skillPath": "skills/planning-and-task-breakdown/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:28.004Z"
+    },
+    "security-and-hardening": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.128Z",
+      "skillFolderHash": "9aa16796040a4553100b41a130e1b55e31f1d1ef",
+      "skillPath": "skills/security-and-hardening/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:28.068Z"
+    },
+    "shipping-and-launch": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.129Z",
+      "skillFolderHash": "a208596c335cee379853b4d2846a972ec921fe98",
+      "skillPath": "skills/shipping-and-launch/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:28.143Z"
+    },
+    "source-driven-development": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.130Z",
+      "skillFolderHash": "6dc5f4dc875a4fcd7829fd4eb4c75c43a729bfe0",
+      "skillPath": "skills/source-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:28.190Z"
+    },
+    "spec-driven-development": {
+      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
+      "installedAt": "2026-07-11T09:55:17.130Z",
+      "skillFolderHash": "1897c29ed4dcf99aa9fa89545ba0437572bc5b48",
+      "skillPath": "skills/spec-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-11-19T11:46:49.087Z"
+    },
+    "test-driven-development": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.131Z",
+      "skillFolderHash": "bcd143425480f3ee2740e4fbdf3bb6d5d29c915d",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:28.255Z"
+    },
+    "using-agent-skills": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-07-11T09:55:17.132Z",
+      "skillFolderHash": "e85d7eed879eba506ce48b8c014b903b2359a686",
+      "skillPath": "skills/using-agent-skills/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-09T11:24:28.324Z"
+    }
+  },
+  "version": 3
 }

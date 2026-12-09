@@ -187,14 +187,15 @@ before changing its status or relationships. Search is navigation, not permissio
 ## Task states
 
 API and CLI accept every real state, regardless of contextual browser visibility. The canonical
-order for selectors and status sorting is Icebox, Pending, In Progress, In Review, Done,
-Not Planned, Will Not Do. Main browser defaults select only the first four; hierarchy filters start
-with all seven checked. Explicit CLI status filters select exactly the supplied states.
+order for selectors and status sorting is Icebox, Pending, In Analysis, In Progress, In Review, Done,
+Not Planned, Will Not Do. Main browser defaults select only the first five; hierarchy filters start
+with all eight checked. Explicit CLI status filters select exactly the supplied states.
 
 | Value | Meaning |
 |---|---|
 | `icebox` | Intentionally deferred work that is not currently ready to begin. |
 | `pending` | Work that is ready to be started. |
+| `in_analysis` | Work being investigated or clarified before implementation begins. |
 | `in_progress` | Work actively being performed by a person, an external agent, or both. |
 | `in_review` | Work awaiting human assessment before it can be completed. |
 | `done` | The terminal state for work a human has reviewed and explicitly accepted as complete. |
@@ -203,6 +204,7 @@ with all seven checked. Explicit CLI status filters select exactly the supplied 
 
 Not Planned, Done and Will Not Do are excluded from open counts; explicitly selected closed states
 participate in visible and eligible counts. State changes never remove blocking relationships.
+In Analysis is additional, open and included in fresh browser filters. It does not resolve blockers.
 Not Planned requires an explicit operator decision, like other closed-state choices.
 
 ```sh
@@ -228,17 +230,23 @@ Inspect both endpoint Projects and verify the named edge after mutation. `blocki
 marking either Task Done. Assigned agents may explicitly move nonterminal work to In Progress or
 In Review; terminal transitions and unresolved-blocker overrides require operator decisions.
 
-Moving a Task to Done can return `unresolved_blockers` on stderr with current direct blocker IDs,
-statuses, priorities, Projects, and locations. The Task remains unchanged. A person may confirm the
-IDs already reviewed on the first request or retry after that warning:
+Moving a Task to Done can return `unresolved_blockers` on stderr (exit 3) with one combined set
+of unresolved direct blockers and descendants, including IDs, statuses, priorities, Projects and
+locations. Descendant traversal crosses Lists and ignores display filters; a resolving descendant
+(currently only Done) and its entire subtree are excluded. Direct blockers are checked independently,
+including blockers below a resolving descendant. Not Planned and Will Not Do do not resolve blockers.
+The whole Task update remains unchanged until confirmed. A person may confirm the combined IDs
+already reviewed on the first request or retry after that warning:
 
 ```text
 taskman tasks update --project 9 42 --status done --confirm-unresolved-blockers 12,15
 ```
 
-If a new unresolved blocker appears, review the refreshed warning and obtain human authorization
-for that decision before retrying. The case-specific force override is available only for a Done
-request and requires explicit human authorization to override the unresolved-blocker warning:
+Confirmation remains valid if the combined set is unchanged or shrinks. If a new unconfirmed
+blocker or descendant appears, review the refreshed warning and obtain human authorization before
+retrying; direct-blocker IDs alone do not acknowledge uncovered descendants. The case-specific force
+override is available only for a Done request and requires explicit human authorization to override
+both direct-blocker and descendant warnings for that one request:
 
 ```text
 taskman tasks update --project 9 42 --status done --force-done-with-unresolved-blockers
@@ -273,6 +281,8 @@ taskman tasks blocking show --project 9 42
 taskman tasks blocks add --project 7 12 --target 42
 taskman tasks blocks remove --project 7 12 --target 42
 taskman tasks show --project 7 42 --include-comments
+taskman tasks activity list --project 7 42 --json
+taskman tasks activity list --project 7 42 --include-comments --json
 taskman tasks comments list --project 7 42 --json
 taskman tasks comments add --project 7 42 --text Review-notes --author-name Research-agent --json
 taskman tasks create --project 7 --title Prepare --status pending
@@ -305,6 +315,15 @@ Read the relevant group or leaf help for the complete option set. Before changin
 inspect it with `show` or `list`, then make one explicit, ID-based mutation and verify the result.
 Use `tasks update --parent` to set a parent and `tasks update --no-parent` to clear it. Use
 `tasks hierarchy` to inspect the connected hierarchy before or after a parent mutation.
+
+Activity queries return events only by default; `--include-comments` includes comments in the
+same timeline. This is mutable consolidated history: same-account edits to the same field or
+relationship within a sliding minute merge, move to the latest change time, and disappear if
+fully undone. It is not a complete audit trail. Creation, title, status, priority, due date,
+List, parent and blocking changes are recorded; description edits are excluded. Events identify
+the authenticated account, with no custom author override. JSON retains typed before/after values,
+historical reference labels, UTC event times and naive local due dates. Existing comments commands
+and `tasks show --include-comments` still return their ordinary comment representations.
 
 Read the Task and its thread before adding a comment. An explicit Task assignment authorizes
 relevant evidence comments; otherwise obtain an operator request. Inspect the returned comment

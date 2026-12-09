@@ -1,65 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-07-11T09:58:12.296Z",
-      "updatedAt": "2026-07-11T09:58:12.296Z"
-    },
-    "code-review-excellence": {
-      "source": "wshobson/agents",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/wshobson/agents.git",
-      "skillPath": "plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
-      "skillFolderHash": "eb067e9432b526fe6a13cea53be60ad6f853fced",
-      "installedAt": "2026-02-21T09:31:53.032Z",
-      "updatedAt": "2026-10-22T07:19:30.114Z"
-    },
-    "orca-cli": {
-      "source": "stablyai/orca",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/stablyai/orca.git",
-      "skillPath": "skills/orca-cli/SKILL.md",
-      "skillFolderHash": "16687e22e2cd1acc26c39c120e7d8fa4b0216175",
-      "installedAt": "2026-07-17T06:35:37.149Z",
-      "updatedAt": "2026-11-19T11:46:38.345Z",
-      "commit": "1008655631e4934a6aa8b9f7080ffd535a1d79c3"
-    },
-    "orchestration": {
-      "source": "stablyai/orca",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/stablyai/orca.git",
-      "skillPath": "skills/orchestration/SKILL.md",
-      "skillFolderHash": "e9634d4e858f11f2408a7627dea56de594bf1167",
-      "installedAt": "2026-07-17T06:35:37.155Z",
-      "updatedAt": "2026-11-19T11:46:38.779Z",
-      "commit": "1008655631e4934a6aa8b9f7080ffd535a1d79c3"
-    },
-    "diagram-design": {
-      "source": "cathrynlavery/diagram-design",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
-      "skillPath": "skills/diagram-design/SKILL.md",
-      "skillFolderHash": "ed58ce288b23b5fc2f26b57e91c794088cc557bd",
-      "installedAt": "2026-10-06T19:11:12.724Z",
-      "updatedAt": "2026-11-19T11:46:40.327Z",
-      "commit": "d74d8c2d0c78a9e1efd43137f6a9a51182a8b5f0"
-    },
-    "orca-computer-use": {
-      "source": "stablyai/orca",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/stablyai/orca.git",
-      "skillPath": "skills/orca-computer-use/SKILL.md",
-      "skillFolderHash": "f892c6f03fe8e6fbd6eca4d403e253a8f9f80f70",
-      "installedAt": "2026-11-13T12:04:31.535Z",
-      "updatedAt": "2026-11-19T11:46:39.164Z",
-      "commit": "1008655631e4934a6aa8b9f7080ffd535a1d79c3"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -78,5 +17,66 @@
     "warp",
     "zed",
     "augment"
-  ]
+  ],
+  "skills": {
+    "code-review-excellence": {
+      "installedAt": "2026-02-21T09:31:53.032Z",
+      "skillFolderHash": "eb067e9432b526fe6a13cea53be60ad6f853fced",
+      "skillPath": "plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "updatedAt": "2026-10-22T07:19:30.114Z"
+    },
+    "diagram-design": {
+      "commit": "28471cd234817497e551aac4bbbdd4120ea800ef",
+      "installedAt": "2026-10-06T19:11:12.724Z",
+      "skillFolderHash": "dfcd6aac57ef69d565ff5dd725b22256b7d0cef7",
+      "skillPath": "skills/diagram-design/SKILL.md",
+      "source": "cathrynlavery/diagram-design",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
+      "updatedAt": "2026-12-09T11:24:12.894Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-07-11T09:58:12.296Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-07-11T09:58:12.296Z"
+    },
+    "orca-cli": {
+      "commit": "5b9856118b1a406e01fb7b67790dd843747a7d2a",
+      "installedAt": "2026-07-17T06:35:37.149Z",
+      "skillFolderHash": "0e83dcfe16956ee7bb3a0ce1ae7cb515ffdacd1c",
+      "skillPath": "skills/orca-cli/SKILL.md",
+      "source": "stablyai/orca",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/stablyai/orca.git",
+      "updatedAt": "2026-12-09T11:24:09.664Z"
+    },
+    "orca-computer-use": {
+      "commit": "5b9856118b1a406e01fb7b67790dd843747a7d2a",
+      "installedAt": "2026-11-13T12:04:31.535Z",
+      "skillFolderHash": "f5eb15454b7488c0e8361d491472db1437beda58",
+      "skillPath": "skills/orca-computer-use/SKILL.md",
+      "source": "stablyai/orca",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/stablyai/orca.git",
+      "updatedAt": "2026-12-09T11:24:10.937Z"
+    },
+    "orchestration": {
+      "commit": "5b9856118b1a406e01fb7b67790dd843747a7d2a",
+      "installedAt": "2026-07-17T06:35:37.155Z",
+      "skillFolderHash": "b0a81132a0324d4a2d5e8916aedf35ee450a96ae",
+      "skillPath": "skills/orchestration/SKILL.md",
+      "source": "stablyai/orca",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/stablyai/orca.git",
+      "updatedAt": "2026-12-09T11:24:10.263Z"
+    }
+  },
+  "version": 3
 }

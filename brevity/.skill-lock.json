@@ -1,25 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "i-have-adhd": {
-      "source": "ayghri/i-have-adhd",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ayghri/i-have-adhd.git",
-      "skillPath": "skills/i-have-adhd/SKILL.md",
-      "skillFolderHash": "759f1e56d0d2fdd3819d2a53b81e72767c08d914",
-      "installedAt": "2026-09-09T09:25:32.681Z",
-      "updatedAt": "2026-10-14T09:41:18.315Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-09-09T09:25:34.987Z",
-      "updatedAt": "2026-09-09T09:25:34.987Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -36,5 +15,27 @@
     "opencode",
     "warp",
     "zed"
-  ]
+  ],
+  "skills": {
+    "find-skills": {
+      "installedAt": "2026-09-09T09:25:34.987Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-09-09T09:25:34.987Z"
+    },
+    "i-have-adhd": {
+      "commit": "e32d02007cdb317887b52327ea66da0cc9c7a319",
+      "installedAt": "2026-09-09T09:25:32.681Z",
+      "skillFolderHash": "e7eccf21fb5f410ad08e5ae2c04838b21530f0ba",
+      "skillPath": "skills/i-have-adhd/SKILL.md",
+      "source": "ayghri/i-have-adhd",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ayghri/i-have-adhd.git",
+      "updatedAt": "2026-12-09T11:24:15.773Z"
+    }
+  },
+  "version": 3
 }

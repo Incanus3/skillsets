@@ -1,6 +1,6 @@
 ---
 name: summarize-cli-history
-description: "Reconstruct or summarize work from historical Augment, Codex, or other CLI session archives across multiple days. Manual invocation only: apply only if the user explicitly invokes `$summarize-cli-history`; never select automatically from a natural-language request."
+description: "Reconstruct or summarize work from historical Augment, Claude Code, Codex, or other CLI session archives across multiple days. Manual invocation only: apply only if the user explicitly invokes `$summarize-cli-history`; never select automatically from a natural-language request."
 ---
 
 # Summarize CLI History
@@ -19,7 +19,8 @@ Never expose secrets, credentials, raw transcripts, or full prompts. Report only
 
 ## Required workflow
 
-1. **Discover and inventory.** Locate archive roots; ledger every in-range file with source, stable ID/path,
+1. **Discover and inventory.** Check local Augment, Claude Code, and Codex session archives by default,
+   plus any other relevant CLI archives you discover. Ledger every in-range file with source, stable ID/path,
    start, end, size, and state (`empty`, `pending`, `reviewed`, or `unreadable`). Place cross-midnight activity on
    the correct day when event timestamps exist.
 2. **Choose bounded units.** Read short sessions directly. Split large sessions by outer conversation turns or
